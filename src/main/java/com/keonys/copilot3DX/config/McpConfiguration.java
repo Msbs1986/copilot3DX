@@ -13,6 +13,7 @@ import com.keonys.copilot3DX.mcp.HeaderOperationMcpTools;
 import com.keonys.copilot3DX.mcp.ManufacturingItemExpandMcpTools;
 import com.keonys.copilot3DX.mcp.ManufacturingItemMcpTools;
 import com.keonys.copilot3DX.mcp.MaturityMcpTools;
+import com.keonys.copilot3DX.mcp.ReferencedDocumentTools;
 import com.keonys.copilot3DX.mcp.WorkPlanMcpTools;
 
 @Configuration
@@ -24,12 +25,13 @@ public class McpConfiguration {
 			ManufacturingItemExpandMcpTools manufacturingItemExpandMcpTools,
 			EngineeringItemMcpTools engineeringItemMcpTools, DocumentTools documentTools,
 			EngineeringItemExpandMcpTools engineeringItemExpandMcpTools, MaturityMcpTools maturityMcpTools,
-			WorkPlanMcpTools workPlanMcpTools, HeaderOperationMcpTools headerOperationMcpTools) {
+			WorkPlanMcpTools workPlanMcpTools, HeaderOperationMcpTools headerOperationMcpTools,
+			ReferencedDocumentTools referencedDocumentTools) {
 
 		return MethodToolCallbackProvider.builder()
 				.toolObjects(changeActionMcpTools, manufacturingItemMcpTools, manufacturingItemExpandMcpTools,
 						engineeringItemMcpTools, documentTools, engineeringItemExpandMcpTools, maturityMcpTools,
-						workPlanMcpTools, headerOperationMcpTools)
+						workPlanMcpTools, headerOperationMcpTools, referencedDocumentTools)
 				.build();
 	}
 }
